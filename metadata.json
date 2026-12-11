@@ -1,0 +1,6 @@
+{
+  "name": "Glass Launcher",
+  "description": "iOS 26 Liquid Glass Home Screen Launcher with authentic HIG widgets, smooth spring animations, Spotlight Search, App Library, and icon & wallpaper customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

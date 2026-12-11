@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Glass Launcher</string>
+    <string name="search_placeholder">Search</string>
+    <string name="app_library_title">App Library</string>
+    <string name="suggestions_title">Suggestions</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="apply">Apply</string>
+    <string name="widgets_title">Widgets</string>
+    <string name="customize_title">Customize</string>
+    <string name="add_widgets">Add Widgets</string>
+    <string name="edit_pages">Edit Pages</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="set_default_launcher">Set as Default Home</string>
+    <string name="no_calendar_permission">No Calendar permission.\nClick to grant!</string>
+    <string name="calendar_empty_events">No upcoming events today</string>
+    <string name="battery_title">Battery</string>
+    <string name="storage_title">Storage</string>
+    <string name="weather_title">Weather</string>
+    <string name="calendar_title">Calendar</string>
+    <string name="style_default">Default</string>
+    <string name="style_dark">Dark</string>
+    <string name="style_clear">Clear</string>
+    <string name="style_bubble">Bubble</string>
+    <string name="style_tinted">Tinted</string>
+    <string name="wallpaper_library">Library</string>
+    <string name="wallpaper_color">Color</string>
+    <string name="wallpaper_gradient">Gradient</string>
+    <string name="wallpaper_photo">Photo</string>
+    <string name="wallpaper_blur">Blur</string>
+    <string name="settings_title">Settings</string>
+</resources>
